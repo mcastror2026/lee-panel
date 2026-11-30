@@ -1,56 +1,56 @@
 {
   "consultas": {
-    "actualizado": "23 nov",
+    "actualizado": "30 nov",
     "cursos": [
       {
         "nombre": "Biología Celular",
-        "total": 17,
+        "total": 11,
         "temas": [
           {
-            "nombre": "Replicación del ADN",
-            "veces": 6
+            "nombre": "Transcripción en células eucariotas",
+            "veces": 4
           },
           {
-            "nombre": "Meiosis y recombinación",
-            "veces": 3
+            "nombre": "ARN polimerasa en eucariontes",
+            "veces": 2
           },
           {
-            "nombre": "Topoisomerasa",
-            "veces": 3
+            "nombre": "Secuencias codificantes y no codificantes",
+            "veces": 2
           },
           {
-            "nombre": "Transcripción y promotores",
+            "nombre": "Función de la proteína Rho",
             "veces": 1
           },
           {
-            "nombre": "Cultivo de leguminosas",
+            "nombre": "Pérdida de secuencia promotora",
             "veces": 1
           }
         ]
       },
       {
         "nombre": "Bioquímica",
-        "total": 22,
+        "total": 20,
         "temas": [
           {
-            "nombre": "Lipoproteínas y perfil lipídico",
+            "nombre": "Lípidos síntesis y degradación",
             "veces": 10
           },
           {
-            "nombre": "Metabolismo del glucógeno",
-            "veces": 5
+            "nombre": "Ciclo de la urea y amonio",
+            "veces": 3
           },
           {
-            "nombre": "Enfermedades del glucógeno",
-            "veces": 2
-          },
-          {
-            "nombre": "Metabolismo de lípidos",
-            "veces": 2
-          },
-          {
-            "nombre": "Metabolismo de aminoácidos",
+            "nombre": "Carnitina y cardiomiopatías",
             "veces": 1
+          },
+          {
+            "nombre": "Ácidos grasos y alimentos",
+            "veces": 1
+          },
+          {
+            "nombre": "Enterocito y linfa",
+            "veces": 2
           }
         ]
       }
