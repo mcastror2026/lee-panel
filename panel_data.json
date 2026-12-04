@@ -58,8 +58,8 @@
   },
   "servidor": {
     "cpu_pct": 6,
-    "ram_pct": 33,
-    "ram_usado_gb": "5,2",
+    "ram_pct": 35,
+    "ram_usado_gb": "5,4",
     "ram_total_gb": "15,5",
     "disco_pct": 8
   },
