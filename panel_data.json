@@ -1,56 +1,35 @@
 {
   "consultas": {
-    "actualizado": "30 nov",
+    "actualizado": "7 dic",
     "cursos": [
       {
         "nombre": "Biología Celular",
-        "total": 11,
-        "temas": [
-          {
-            "nombre": "Transcripción en células eucariotas",
-            "veces": 4
-          },
-          {
-            "nombre": "ARN polimerasa en eucariontes",
-            "veces": 2
-          },
-          {
-            "nombre": "Secuencias codificantes y no codificantes",
-            "veces": 2
-          },
-          {
-            "nombre": "Función de la proteína Rho",
-            "veces": 1
-          },
-          {
-            "nombre": "Pérdida de secuencia promotora",
-            "veces": 1
-          }
-        ]
+        "total": 0,
+        "temas": []
       },
       {
         "nombre": "Bioquímica",
-        "total": 20,
+        "total": 8,
         "temas": [
           {
-            "nombre": "Lípidos síntesis y degradación",
-            "veces": 10
-          },
-          {
-            "nombre": "Ciclo de la urea y amonio",
+            "nombre": "Proteínas generalidades",
             "veces": 3
           },
           {
-            "nombre": "Carnitina y cardiomiopatías",
-            "veces": 1
-          },
-          {
-            "nombre": "Ácidos grasos y alimentos",
-            "veces": 1
-          },
-          {
-            "nombre": "Enterocito y linfa",
+            "nombre": "Digestión y absorción proteínas",
             "veces": 2
+          },
+          {
+            "nombre": "Toxicidad del amonio",
+            "veces": 1
+          },
+          {
+            "nombre": "Método de Biuret",
+            "veces": 1
+          },
+          {
+            "nombre": "Cuerpos cetónicos y aminoácidos",
+            "veces": 1
           }
         ]
       }
