@@ -1,6 +1,6 @@
 {
   "consultas": {
-    "actualizado": "7 dic",
+    "actualizado": "14 dic",
     "cursos": [
       {
         "nombre": "Biología Celular",
@@ -9,26 +9,10 @@
       },
       {
         "nombre": "Bioquímica",
-        "total": 8,
+        "total": 1,
         "temas": [
           {
-            "nombre": "Proteínas generalidades",
-            "veces": 3
-          },
-          {
-            "nombre": "Digestión y absorción proteínas",
-            "veces": 2
-          },
-          {
-            "nombre": "Toxicidad del amonio",
-            "veces": 1
-          },
-          {
-            "nombre": "Método de Biuret",
-            "veces": 1
-          },
-          {
-            "nombre": "Cuerpos cetónicos y aminoácidos",
+            "nombre": "Cinética enzimática Vmax Km",
             "veces": 1
           }
         ]
