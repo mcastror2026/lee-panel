@@ -21,11 +21,11 @@
   },
   "servidor": {
     "cpu_pct": 0,
-    "ram_pct": 19,
-    "ram_usado_gb": "3,0",
+    "ram_pct": 18,
+    "ram_usado_gb": "2,7",
     "ram_total_gb": "15,5",
     "disco_pct": 8
   },
   "visitas": 613,
-  "respaldo": "14 dic · 01:05"
+  "respaldo": "20 dic · 04:00"
 }
