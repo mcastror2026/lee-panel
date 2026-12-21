@@ -1,6 +1,6 @@
 {
   "consultas": {
-    "actualizado": "14 dic",
+    "actualizado": "21 dic",
     "cursos": [
       {
         "nombre": "Biología Celular",
@@ -9,10 +9,14 @@
       },
       {
         "nombre": "Bioquímica",
-        "total": 1,
+        "total": 2,
         "temas": [
           {
-            "nombre": "Cinética enzimática Vmax Km",
+            "nombre": "Metabolismo de carbohidratos",
+            "veces": 1
+          },
+          {
+            "nombre": "Hormonas presentes",
             "veces": 1
           }
         ]
