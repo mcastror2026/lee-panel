@@ -1,6 +1,6 @@
 {
   "consultas": {
-    "actualizado": "21 dic",
+    "actualizado": "28 dic",
     "cursos": [
       {
         "nombre": "Biología Celular",
@@ -9,17 +9,8 @@
       },
       {
         "nombre": "Bioquímica",
-        "total": 2,
-        "temas": [
-          {
-            "nombre": "Metabolismo de carbohidratos",
-            "veces": 1
-          },
-          {
-            "nombre": "Hormonas presentes",
-            "veces": 1
-          }
-        ]
+        "total": 0,
+        "temas": []
       }
     ]
   },
